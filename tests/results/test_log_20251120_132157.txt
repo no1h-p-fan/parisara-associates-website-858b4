@@ -1,0 +1,40 @@
+[2025-11-20 13:21:58] [PASS] Homepage HTTP Status: HTTP 200 - Success
+[2025-11-20 13:21:59] [PASS] Homepage: Load time: 121ms
+[2025-11-20 13:21:59] [PASS] Homepage Brand Name: Content contains 'Parisara'
+[2025-11-20 13:21:59] [PASS] Homepage Company Name: Content contains 'Associates'
+[2025-11-20 13:21:59] [PASS] Homepage Main Content: Content contains 'sourcing'
+[2025-11-20 13:21:59] [PASS] Homepage SEO: Good SEO implementation (4/5)
+[2025-11-20 13:21:59] [WARN] Homepage Accessibility: Basic accessibility features (2/4)
+[2025-11-20 13:21:59] [PASS] Homepage Responsive: Responsive design elements found (2/3)
+[2025-11-20 13:21:59] [PASS] Homepage Resources: Resources loaded: 2 JS files, 2 CSS files
+[2025-11-20 13:21:59] [PASS] Homepage Page HTTP Status: HTTP 200 - Success
+[2025-11-20 13:22:00] [PASS] Homepage Page: Load time: 179ms
+[2025-11-20 13:22:00] [PASS] About Page HTTP Status: HTTP 200 - Success
+[2025-11-20 13:22:00] [PASS] About Page: Load time: 80ms
+[2025-11-20 13:22:00] [PASS] About Page Content: Content contains 'about\|story\|expertise'
+[2025-11-20 13:22:01] [PASS] Services Page HTTP Status: HTTP 200 - Success
+[2025-11-20 13:22:01] [PASS] Services Page: Load time: 84ms
+[2025-11-20 13:22:01] [PASS] Services Page Content: Content contains 'service\|solution\|industry'
+[2025-11-20 13:22:02] [PASS] Portfolio Page HTTP Status: HTTP 200 - Success
+[2025-11-20 13:22:02] [PASS] Portfolio Page: Load time: 85ms
+[2025-11-20 13:22:02] [PASS] Portfolio Page Content: Content contains 'portfolio\|project\|case'
+[2025-11-20 13:22:03] [PASS] Contact Page HTTP Status: HTTP 200 - Success
+[2025-11-20 13:22:03] [PASS] Contact Page: Load time: 81ms
+[2025-11-20 13:22:03] [PASS] Contact Page Content: Content contains 'contact\|message\|email'
+[2025-11-20 13:22:03] [PASS] Contact Form: Contact form found
+[2025-11-20 13:22:03] [PASS] Contact Form Fields: Form fields present (name, email, message)
+[2025-11-20 13:22:03] [WARN] Form Validation: Form validation not clearly visible
+[2025-11-20 13:22:03] [WARN] Security Headers: Limited security headers
+[2025-11-20 13:22:04] [WARN] Robots.txt: robots.txt not accessible (HTTP 404)
+[2025-11-20 13:22:04] [WARN] Sitemap.xml: sitemap.xml not accessible (HTTP 404)
+[2025-11-20 13:22:04] [PASS] Hero Section: Hero section found
+[2025-11-20 13:22:04] [PASS] Navigation: Navigation elements found
+[2025-11-20 13:22:04] [PASS] Footer: Footer section found
+[2025-11-20 13:22:04] [PASS] Company Content: Industry specializations mentioned
+[2025-11-20 13:22:04] [PASS] Contact Info: Contact information present
+[2025-11-20 13:22:04] [PASS] / Mobile Viewport: Mobile viewport configured
+[2025-11-20 13:22:04] [PASS] about Mobile Viewport: Mobile viewport configured
+[2025-11-20 13:22:04] [PASS] services Mobile Viewport: Mobile viewport configured
+[2025-11-20 13:22:04] [PASS] portfolio Mobile Viewport: Mobile viewport configured
+[2025-11-20 13:22:04] [PASS] contact Mobile Viewport: Mobile viewport configured
+[2025-11-20 13:22:05] [PASS] Average Load Time: Average: 70ms (5 pages tested)
